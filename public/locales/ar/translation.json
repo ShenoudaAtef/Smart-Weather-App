@@ -1,0 +1,9 @@
+{
+    "searchplaceholder": "ابحث عن مدينة",
+    "min": "الصغري",
+    "max": "الكبري",
+    "allowlocation": "يرجى السماح بالوصول إلى الموقع أو ابحث عن مدينة",
+    "langButton": "الانجليزية",
+    "locationNotFound": "لم يتم العثور على الموقع",
+    "failedToFetchData": "فشل جلب البيانات"
+}

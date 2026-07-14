@@ -1,0 +1,9 @@
+{
+    "searchplaceholder": "search for a city",
+    "min": "min",
+    "max": "max",
+    "allowlocation": "please Allow access to site or search for a city",
+    "langButton": "Arabic",
+    "locationNotFound": "Location not found",
+    "failedToFetchData": "Failed to fetch data"
+}
